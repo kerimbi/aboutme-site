@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Жанерке Керімби — портфолио</title>
+  <meta name="description" content="">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%232a3bff%27/%3E%3Ctext x=%2716%27 y=%2724%27 font-size=%2722%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23ffd93d%27 font-family=%27sans-serif%27%3EZ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="ui.skip">Skip to content</a>
+
+  <header class="header">
+    <a class="logo" href="#home" aria-label="Zhanerke Kerimbi">zhanerke<span>.</span></a>
+
+    <nav class="nav" aria-label="Main">
+      <a href="#about" data-i18n="nav.about">Education</a>
+      <a href="#courses" data-i18n="nav.courses">Courses</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#activity" data-i18n="nav.activity">Activity</a>
+      <a href="#plans" data-i18n="nav.plans">Plans</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="langs" role="group" aria-label="Language">
+      <button class="lang" data-lang="kk" lang="kk" aria-pressed="false">ҚАЗ</button>
+      <button class="lang" data-lang="ru" lang="ru" aria-pressed="false">РУС</button>
+      <button class="lang" data-lang="en" lang="en" aria-pressed="false">ENG</button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="home" aria-labelledby="h-home">
+      <div class="hero__text">
+        <p class="hero__hello" data-i18n="hero.hello">Hello, I'm</p>
+        <h1 id="h-home" class="hero__name" data-i18n="hero.name">Zhanerke Kerimbi</h1>
+        <p class="hero__role" data-i18n="hero.role"></p>
+        <p class="hero__intro" data-i18n="hero.intro"></p>
+        <div class="hero__actions">
+          <a class="btn btn--dark" href="#projects" data-i18n="hero.ctaProjects">See projects</a>
+          <a class="btn" href="#contact" data-i18n="hero.ctaContact">Get in touch</a>
+        </div>
+      </div>
+        </section>
+
+    <!-- EDUCATION -->
+    <section class="section reveal" id="about" aria-labelledby="h-about">
+      <div class="section__head">
+        <span class="section__num">01</span>
+        <h2 id="h-about" data-i18n="about.title">Education</h2>
+      </div>
+      <div class="split">
+        <article class="edu">
+          <span class="muted small" data-i18n="about.kbtuDate">2024 – 2028</span>
+          <h3 data-i18n="about.kbtu">KBTU</h3>
+          <p class="place" data-i18n="about.kbtuPlace"></p>
+          <p class="muted" data-i18n="about.kbtuMajor"></p>
+          <h4 class="label" data-i18n="about.achTitle">Achievements</h4>
+          <ul class="badges" id="ach-uni"></ul>
+        </article>
+        <article class="edu">
+          <span class="muted small" data-i18n="about.schoolDate">2013 – 2024</span>
+          <h3 data-i18n="about.school">School</h3>
+          <p class="place" data-i18n="about.schoolPlace"></p>
+          <h4 class="label" data-i18n="about.achTitle">Achievements</h4>
+          <ul class="badges" id="ach-school"></ul>
+        </article>
+      </div>
+      <div class="gskills" id="gskills"></div>
+    </section>
+
+    <!-- COURSES -->
+    <section class="section reveal" id="courses" aria-labelledby="h-courses">
+      <div class="section__head">
+        <span class="section__num">02</span>
+        <h2 id="h-courses" data-i18n="courses.title">Completed courses</h2>
+      </div>
+      <p class="lead" data-i18n="courses.lead"></p>
+      <div class="grid grid--4" id="course-list"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section reveal" id="projects" aria-labelledby="h-projects">
+      <div class="section__head">
+        <span class="section__num">03</span>
+        <h2 id="h-projects" data-i18n="projects.title">Projects</h2>
+      </div>
+      <h3 class="label" data-i18n="projects.personal">Personal projects</h3>
+      <div class="grid grid--2" id="project-personal"></div>
+      <h3 class="label label--gap" data-i18n="projects.school">School project</h3>
+      <div class="grid grid--2" id="project-school"></div>
+      <h3 class="label label--gap" data-i18n="projects.university">University projects</h3>
+      <div class="grid grid--2" id="project-university"></div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section reveal" id="skills" aria-labelledby="h-skills">
+      <div class="section__head">
+        <span class="section__num">04</span>
+        <h2 id="h-skills" data-i18n="skills.title">Skills</h2>
+      </div>
+      <div class="grid grid--4" id="skill-list"></div>
+    </section>
+
+    <!-- ACTIVITY -->
+    <section class="section reveal" id="activity" aria-labelledby="h-activity">
+      <div class="section__head">
+        <span class="section__num">05</span>
+        <h2 id="h-activity" data-i18n="activity.title">Experience</h2>
+      </div>
+      <div class="pair">
+        <div>
+          <h3 class="label" data-i18n="activity.jobTitle">Work experience</h3>
+          <div class="stack" id="job-list"></div>
+        </div>
+        <div>
+          <h3 class="label" data-i18n="activity.extraTitle">Extracurriculars</h3>
+          <div class="stack" id="extra-list"></div>
+        </div>
+      </div>
+      <h3 class="label label--gap" data-i18n="activity.hobbyTitle">Hobbies</h3>
+      <ul class="tags tags--big" id="hobby-list"></ul>
+    </section>
+
+    <!-- PLANS -->
+    <section class="section reveal" id="plans" aria-labelledby="h-plans">
+      <div class="section__head">
+        <span class="section__num">06</span>
+        <h2 id="h-plans" data-i18n="plans.title">Future plans</h2>
+      </div>
+      <ol class="grid grid--3 plans" id="plan-list"></ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section reveal" id="contact" aria-labelledby="h-contact">
+      <div class="section__head">
+        <span class="section__num">07</span>
+        <h2 id="h-contact" data-i18n="contact.title">Contact</h2>
+      </div>
+      <div class="split">
+        <div>
+          <p class="lead" data-i18n="contact.lead"></p>
+          <ul class="contacts">
+            <li>
+              <span class="muted">Email</span>
+              <a href="mailto:zhanerkekerimbi@gmail.com">zhanerkekerimbi@gmail.com</a>
+              <button class="copy" type="button" data-copy="zhanerkekerimbi@gmail.com" data-i18n="contact.copy">copy</button>
+            </li>
+            <li>
+              <span class="muted">Telegram</span>
+              <a href="https://t.me/zzhakoshh" rel="noopener">@zzhakoshh</a>
+            </li>
+            <li>
+              <span class="muted">GitHub</span>
+              <a href="https://github.com/kerimbi" rel="noopener">github.com/kerimbi</a>
+            </li>
+          </ul>
+        </div>
+        <div class="privacy">
+          <h3 data-i18n="contact.privacyTitle">Privacy</h3>
+          <p class="muted" data-i18n="contact.privacy"></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footer.text">© 2026 Zhanerke Kerimbi</p>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
