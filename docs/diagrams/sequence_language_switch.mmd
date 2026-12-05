@@ -1,0 +1,21 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser (index.html)
+  participant A as app.js
+  participant I as i18n.js (I18N)
+  participant D as data.js (DATA)
+  participant L as localStorage
+  V->>B: open page
+  B->>A: scripts run (end of body)
+  A->>L: read "lang"
+  L-->>A: kk | ru | en | null
+  A->>A: lang = saved or default
+  A->>B: set html[lang], lang buttons state
+  A->>I: I18N[lang][key] for each [data-i18n]
+  A->>D: pick({kk,ru,en}) for each content card
+  A->>B: render sections
+  V->>B: click РУС
+  B->>A: setLang("ru")
+  A->>L: write "lang" = ru (try/catch if storage blocked)
+  A->>B: update html[lang], re-render all text
+  B-->>V: whole page in Russian, no reload

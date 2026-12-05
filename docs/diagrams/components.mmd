@@ -1,0 +1,19 @@
+flowchart LR
+  subgraph Browser
+    HTML["index.html<br/>semantic skeleton + data-i18n"]
+    CSS["css/style.css<br/>tokens, grid, marquee, responsive"]
+    subgraph JS
+      APP["app.js<br/>render*, setLang, reveal, copy-email"]
+      I18N["i18n.js<br/>UI strings kk/ru/en"]
+      DATA["data.js<br/>content kk/ru/en"]
+    end
+    LS[("localStorage<br/>lang")]
+  end
+  HOST["InfinityFree static hosting (HTTPS)"]
+  HTML --> CSS
+  HTML --> APP
+  APP --> I18N
+  APP --> DATA
+  APP <--> LS
+  HOST -- serves files --> HTML
+  FONTS["Google Fonts<br/>Montserrat, Inter"] --> CSS

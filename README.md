@@ -15,6 +15,10 @@ js/data.js      content (education, projects, activity...) in kk / ru / en
 js/app.js       renders content, language switcher, copy-email, reveal on scroll
 ```
 
+## Tests and documentation
+- `tests/run_tests.py` - 17 automated checks (Playwright + Chrome): `python3 tests/run_tests.py .` (results in `tests/results.json`).
+- `docs/diagrams/` - Mermaid sources (`*.mmd`) and rendered PNGs: sitemap, use cases, sequence (language switch), components, wireframes.
+
 ## Run locally
 Open `index.html` in a browser, or run `python3 -m http.server 8000` and visit http://localhost:8000.
 

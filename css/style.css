@@ -199,7 +199,7 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
 @media (max-width: 760px) {
   .header { flex-wrap: wrap; gap: .6rem; }
   .langs { margin-left: auto; }
-  .nav { order: 3; width: 100%; margin: 0; }
+  .nav { order: 3; width: 100%; margin: 0; flex-wrap: wrap; overflow-x: visible; }
 
   .hero { min-height: 0; max-height: none; padding: 2rem 0 2.5rem; }
 

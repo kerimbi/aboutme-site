@@ -1,0 +1,104 @@
+[
+ {
+  "id": "T01",
+  "name": "Navigation: every menu anchor points to an existing section",
+  "result": "PASS",
+  "detail": "6 anchors, missing=[]"
+ },
+ {
+  "id": "T02",
+  "name": "Language switch: <html lang> follows kk/ru/en",
+  "result": "PASS",
+  "detail": "{'kk': 'kk', 'ru': 'ru', 'en': 'en'}"
+ },
+ {
+  "id": "T03",
+  "name": "Language switch: section headings change in each language",
+  "result": "PASS",
+  "detail": "{'kk': 'Білімі', 'ru': 'Образование', 'en': 'Education'}"
+ },
+ {
+  "id": "T04",
+  "name": "Translations: no empty or untranslated data-i18n element in any language",
+  "result": "PASS",
+  "detail": "{'kk': [], 'ru': [], 'en': []}"
+ },
+ {
+  "id": "T05",
+  "name": "Selected language persists after reload (localStorage)",
+  "result": "PASS",
+  "detail": "lang after reload=kk"
+ },
+ {
+  "id": "T06",
+  "name": "UTF-8 declared and Kazakh letters (Ә Ғ Қ Ң Ө Ұ Ү Һ І) render",
+  "result": "PASS",
+  "detail": "charset=UTF-8"
+ },
+ {
+  "id": "T07",
+  "name": "External links: all open safely (rel=noopener) and are https",
+  "result": "PASS",
+  "detail": "10 links"
+ },
+ {
+  "id": "T08",
+  "name": "No JavaScript errors on load or language switch",
+  "result": "PASS",
+  "detail": "[]"
+ },
+ {
+  "id": "T09",
+  "name": "Semantic HTML: one h1, main, nav, footer, skip link",
+  "result": "PASS",
+  "detail": "{'h1': 1, 'main': True, 'nav': True, 'footer': True, 'skip': True}"
+ },
+ {
+  "id": "T10",
+  "name": "Keyboard: Tab reaches skip link, logo, nav in order",
+  "result": "PASS",
+  "detail": "first 6 focus targets=A,A,A,A,A,A"
+ },
+ {
+  "id": "T11",
+  "name": "Accessibility: text/background contrast >= 4.5:1 for the palette pairs",
+  "result": "PASS",
+  "detail": "minimum ratio 6.35"
+ },
+ {
+  "id": "T12",
+  "name": "Images have alt text",
+  "result": "PASS",
+  "detail": "0 images"
+ },
+ {
+  "id": "T13",
+  "name": "Responsive: no horizontal scroll at 360px width",
+  "result": "PASS",
+  "detail": "overflow=0px"
+ },
+ {
+  "id": "T14",
+  "name": "Responsive: no horizontal scroll at 768px width",
+  "result": "PASS",
+  "detail": "overflow=0px"
+ },
+ {
+  "id": "T15",
+  "name": "Privacy: no phone-number-like string in visible text",
+  "result": "PASS",
+  "detail": "matches=[]"
+ },
+ {
+  "id": "T16",
+  "name": "Contact: e-mail link present, no form that stores data",
+  "result": "PASS",
+  "detail": "mailto present, 0 forms"
+ },
+ {
+  "id": "T17",
+  "name": "Mobile (360px): all 6 menu items visible without horizontal scrolling",
+  "result": "PASS",
+  "detail": "off-screen=[]"
+ }
+]
